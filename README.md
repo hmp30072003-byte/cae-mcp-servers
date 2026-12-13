@@ -6,3 +6,4 @@ Model Context Protocol (MCP) servers and CAE automation bridges for ANSYS, FEA, 
 
 | Skill | Track | Description |
 | --- | --- | --- |
+| `mcp-solidworks-cad-inspector` | `cross_ide_agents` | MCP Server for SOLIDWORKS Assembly Tree & Parameter Inspection |
